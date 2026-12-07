@@ -1,0 +1,9 @@
+project: savantenvs/deconz-rest-plugin
+target: cj-parse
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cj-parse/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_cj_parse
+    libfuzzer: true
+    timeout: 5

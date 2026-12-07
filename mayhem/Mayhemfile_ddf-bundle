@@ -1,0 +1,9 @@
+project: savantenvs/deconz-rest-plugin
+target: ddf-bundle
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ddf-bundle/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_ddf_bundle
+    libfuzzer: true
+    timeout: 5
