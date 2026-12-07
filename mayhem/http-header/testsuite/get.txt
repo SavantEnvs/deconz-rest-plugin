@@ -1,0 +1,4 @@
+GET http://127.0.0.1:8080/api/38D7042DC3/devices
+Content-Length: 0
+Accept: vnd.ddel.v1
+

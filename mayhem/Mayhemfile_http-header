@@ -1,0 +1,9 @@
+project: savantenvs/deconz-rest-plugin
+target: http-header
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/http-header/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_http_header
+    libfuzzer: true
+    timeout: 5
